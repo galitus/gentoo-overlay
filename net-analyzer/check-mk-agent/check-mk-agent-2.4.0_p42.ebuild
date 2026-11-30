@@ -44,7 +44,7 @@ src_unpack() {
 }
 
 src_prepare() {
-	eapply "${FILESDIR}"/smart_multithread.patch
+#	eapply "${FILESDIR}"/smart_multithread.patch
 	eapply_user
 	true
 }
@@ -89,7 +89,7 @@ src_install() {
 	# Install any other useflag-enabled agent plugins
 	exeinto /usr/lib/check_mk_agent/plugins
 	use inventory && newexe agents/plugins/mk_inventory.linux mk_inventory
-	use smart && doexe agents/plugins/smart
+	use smart && doexe ${FILESDIR}/smart
 	use mysql && doexe agents/plugins/mk_mysql
 	use postgres && doexe agents/plugins/mk_postgres.py
 	use zypper && doexe agents/plugins/mk_zypper
