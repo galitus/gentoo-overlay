@@ -5,16 +5,16 @@ EAPI="8"
 
 inherit cmake
 
-CODENAME="Nexus"
+CODENAME="Omega"
 DESCRIPTION="Full-featured MP4 format, MPEG DASH, HLS, CMAF SDK and tools"
 HOMEPAGE="https://github.com/xbmc/Bento4/"
-SRC_URI="https://github.com/xbmc/Bento4/archive/refs/tags/1.6.0-639-6-${CODENAME}.tar.gz"
+SRC_URI="https://github.com/xbmc/Bento4/archive/refs/tags/1.6.0-641-3-${CODENAME}.tar.gz"
 
 SLOT="0"
 LICENSE="Bento4 GPL"
 KEYWORDS="~amd64"
 
-S="${WORKDIR}/Bento4-1.6.0-639-6-Nexus"
+S="${WORKDIR}/Bento4-1.6.0-641-3-Omega"
 
 DEPEND=""
 PATCHES="${FILESDIR}/up2date.patch"
