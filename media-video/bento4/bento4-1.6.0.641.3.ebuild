@@ -17,7 +17,8 @@ KEYWORDS="~amd64"
 S="${WORKDIR}/Bento4-1.6.0-641-3-Omega"
 
 DEPEND=""
-PATCHES="${FILESDIR}/up2date.patch"
+PATCHES=""
+#PATCHES="${FILESDIR}/up2date.patch"
 
 src_configure() {
         local mycmakeargs=(
