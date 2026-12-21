@@ -36,6 +36,7 @@ PATCHES=(
 COMMON_DEPEND="
 	dev-libs/expat
 	=media-tv/kodi-21*
+	dev-libs/pugixml
 	media-video/bento4
 	"
 DEPEND="
